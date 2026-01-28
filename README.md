@@ -1,16 +1,32 @@
-## Hi there 👋
+## Hi 👋, I'm Fahad Khan  
 
-<!--
-**Fahadkhanzada0011/Fahadkhanzada0011** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 PHP Developer | 🌱 Laravel Learner  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 Currently Working On
+- Core PHP projects  
+- Small web applications  
+
+### 🌱 Currently Learning
+- Laravel Framework  
+- MySQL & MVC Architecture  
+
+### 👯 Looking to Collaborate On
+- PHP / Laravel based projects  
+- Open source beginner-friendly projects  
+
+### 🤔 Looking For Help With
+- Laravel best practices  
+- Clean code & project structure  
+
+### 💬 Ask Me About
+- PHP  
+- Laravel basics  
+- Backend development  
+
+### 📫 How to Reach Me 
+- GitHub: https://github.com/Fahadkhanzada0011  
+
+### ⚡ Fun Fact
+- I love turning ideas into working code 🚀
